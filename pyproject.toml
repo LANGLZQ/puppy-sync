@@ -1,0 +1,6 @@
+[project]
+name = "puppy-sync"
+version = "1.1.0"
+description = "小狗文件同步：本地两文件夹同步：双向/镜像/单向更新、预览、冲突副本、忽略规则（无广告）"
+requires-python = ">=3.9"
+dependencies = []
